@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Chotu Don ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  overflow: hidden;
+}
+
+h1 {
+  color: white;
+  font-size: 50px;
+  margin-top: 120px;
+}
+
+p {
+  color: white;
+  font-size: 22px;
+  padding: 0 20px;
+}
+
+button {
+  font-size: 22px;
+  padding: 12px 30px;
+  margin: 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.yes {
+  background-color: white;
+  color: #ff4d6d;
+}
+
+.yes:hover {
+  transform: scale(1.1);
+}
+
+.no {
+  background-color: #333;
+  color: white;
+  position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>My Chotu Don ❤️</h1>
+
+<p>
+You’re not just someone I love…  
+you’re my safe place, my happiness,  
+my forever person.  
+<br><br>
+So tell me…
+</p>
+
+<h1>Will You Be My Valentine? 💖</h1>
+
+<button class="yes" onclick="celebrate()">Yes ❤️</button>
+<button class="no" onmouseover="moveButton(this)">No 💔</button>
+
+<script>
+function moveButton(btn) {
+  btn.style.left = Math.random() * 80 + "vw";
+  btn.style.top = Math.random() * 80 + "vh";
+}
+
+function celebrate() {
+  document.body.innerHTML =
+  "<h1 style='color:white; margin-top:200px;'>I Love You So Much, Chotu Don ❤️<br><br>You Just Made Me The Happiest 💕</h1>";
+}
+</script>
+
+</body>
+</html>
